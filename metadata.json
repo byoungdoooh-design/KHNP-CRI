@@ -1,0 +1,6 @@
+{
+  "name": "한국수력원자력 계속운전연구소",
+  "description": "한국수력원자력(KHNP) 중앙연구원 계속운전연구소 공식 홈페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
